@@ -21,14 +21,52 @@ export default async function ContactUsPage({
 
   return (
     <div className="bg-slate-50 py-14 min-h-screen">
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="mb-10">
+      <div className="max-w-7xl mx-auto px-4 space-y-10">
+        <div>
           <span className="text-xs font-bold uppercase tracking-wider text-brand-brass">
             Get In Touch
           </span>
           <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 mt-1">
             Contact Us
           </h1>
+        </div>
+
+        {/* 3 Info Cards: Visit our office, Email Us, Call Us */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex items-start gap-4">
+            <div className="p-3 rounded-xl bg-emerald-50 text-brand-brass">
+              <MapPin className="w-6 h-6" />
+            </div>
+            <div>
+              <h2 className="font-bold text-slate-900 text-base">Visit Our Office</h2>
+              <p className="text-xs text-slate-600 mt-1 leading-relaxed">{setting.address}</p>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex items-start gap-4">
+            <div className="p-3 rounded-xl bg-emerald-50 text-brand-brass">
+              <Mail className="w-6 h-6" />
+            </div>
+            <div>
+              <h2 className="font-bold text-slate-900 text-base">Email Us</h2>
+              <a href={`mailto:${setting.email}`} className="text-sm text-brand-brass font-medium mt-1 block">
+                {setting.email}
+              </a>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex items-start gap-4">
+            <div className="p-3 rounded-xl bg-emerald-50 text-brand-brass">
+              <Phone className="w-6 h-6" />
+            </div>
+            <div>
+              <h2 className="font-bold text-slate-900 text-base">Call Us</h2>
+              <p className="text-sm text-slate-700 font-medium mt-1">{setting.phone}</p>
+              {setting.secondaryPhone && (
+                <p className="text-sm text-slate-700 font-medium">{setting.secondaryPhone}</p>
+              )}
+            </div>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
@@ -65,9 +103,12 @@ export default async function ContactUsPage({
           </div>
 
           <div className="lg:col-span-7 bg-white rounded-2xl border border-slate-200 p-8 shadow-sm">
-            <h2 className="text-xl font-bold text-slate-900 mb-5">
-              Send Us a Message
+            <h2 className="text-xl font-bold text-slate-900">
+              Send Us Message
             </h2>
+            <p className="text-xs text-slate-500 mt-1 mb-5">
+              Your inquiries are important—let’s discuss
+            </p>
             <ContactFormClient defaultProduct={searchParams.product || ''} />
           </div>
         </div>

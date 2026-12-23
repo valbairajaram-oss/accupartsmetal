@@ -38,10 +38,13 @@ export default function ProductCard({
           <img
             src={mainImage}
             alt={product.name}
+            width={600}
+            height={450}
+            loading="lazy"
             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           />
           {product.category && (
-            <span className="absolute top-3 left-3 rounded-full bg-slate-900/80 backdrop-blur-sm px-3 py-1 text-[11px] font-medium text-emerald-300">
+            <span className="absolute top-3 left-3 rounded-full bg-slate-900/90 backdrop-blur-sm px-3 py-1 text-[11px] font-medium text-white">
               {product.category.name}
             </span>
           )}

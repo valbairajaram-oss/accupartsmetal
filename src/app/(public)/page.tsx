@@ -40,6 +40,8 @@ export default async function HomePage() {
           <img
             src="/assets/img/slider/1. Brass Precision components.webp"
             alt="Precision Brass Components"
+            width={1200}
+            height={675}
             className="w-full h-full object-cover"
           />
         </div>
@@ -167,6 +169,9 @@ export default async function HomePage() {
             <img
               src="/assets/img/home/about3-1.jpg"
               alt="About Accuparts Metal Industries"
+              width={800}
+              height={600}
+              loading="lazy"
               className="w-full h-96 object-cover"
             />
           </div>
@@ -237,6 +242,9 @@ export default async function HomePage() {
             <img
               src="/images/industries.webp"
               alt="Industries We Serve"
+              width={800}
+              height={500}
+              loading="lazy"
               className="w-full h-72 object-cover"
             />
           </div>

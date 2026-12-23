@@ -49,7 +49,7 @@ export default function WhatsAppButton({
       target="_blank"
       rel="noopener noreferrer"
       title={`WhatsApp Inquiry${productName ? ` for ${productName}` : ''}`}
-      className={`inline-flex items-center justify-center gap-2 rounded-lg bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold transition-all shadow-sm hover:shadow ${
+      className={`inline-flex items-center justify-center gap-2 rounded-lg bg-[#15803D] hover:bg-[#166534] text-white font-semibold transition-all shadow-sm hover:shadow ${
         compact ? 'px-3 py-2 text-xs' : 'px-4 py-2.5 text-sm'
       } ${className}`}
     >

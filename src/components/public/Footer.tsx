@@ -21,6 +21,9 @@ export default function Footer({
           <img
             src="/assets/img/Accuparts_Metal_Industries.png"
             alt={setting.companyName}
+            width={180}
+            height={56}
+            loading="lazy"
             className="h-14 w-auto object-contain mb-4 bg-white rounded-lg p-1.5"
           />
           <p className="text-sm text-slate-400 leading-relaxed">
@@ -31,7 +34,7 @@ export default function Footer({
 
         {/* Quick Links (Same Links) */}
         <div>
-          <h4 className="text-white font-bold text-base mb-4">Quick Links</h4>
+          <h2 className="text-white font-bold text-base mb-4">Quick Links</h2>
           <ul className="space-y-2.5 text-sm">
             <li><Link href="/" className="hover:text-emerald-400 transition-colors">Home</Link></li>
             <li><Link href="/about-us" className="hover:text-emerald-400 transition-colors">About Us</Link></li>
@@ -46,7 +49,7 @@ export default function Footer({
 
         {/* Products */}
         <div>
-          <h4 className="text-white font-bold text-base mb-4">Our Products</h4>
+          <h2 className="text-white font-bold text-base mb-4">Our Products</h2>
           <ul className="space-y-2.5 text-sm">
             {categories.map((cat) => (
               <li key={cat.id}>
@@ -63,7 +66,7 @@ export default function Footer({
 
         {/* Contact */}
         <div>
-          <h4 className="text-white font-bold text-base mb-4">Contact Us</h4>
+          <h2 className="text-white font-bold text-base mb-4">Contact Us</h2>
           <ul className="space-y-3 text-sm">
             <li className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-emerald-400 shrink-0 mt-1" />
@@ -118,7 +121,7 @@ export default function Footer({
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
-        className="fixed bottom-6 right-6 z-40 flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white shadow-xl hover:scale-105 transition-all"
+        className="fixed bottom-6 right-6 z-40 flex items-center justify-center w-14 h-14 rounded-full bg-[#15803D] hover:bg-[#166534] text-white shadow-xl hover:scale-105 transition-all"
       >
         <WhatsAppIcon className="w-8 h-8" />
       </a>

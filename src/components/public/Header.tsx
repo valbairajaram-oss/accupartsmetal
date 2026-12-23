@@ -67,6 +67,8 @@ export default function Header({
           <img
             src={setting.logoUrl || '/assets/img/logo.png'}
             alt={setting.companyName}
+            width={180}
+            height={48}
             className="h-12 w-auto object-contain"
           />
         </Link>

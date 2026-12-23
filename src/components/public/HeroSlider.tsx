@@ -45,6 +45,10 @@ export default function HeroSlider() {
             key={slide.src}
             src={slide.src}
             alt={slide.alt}
+            width={1200}
+            height={675}
+            fetchPriority={idx === 0 ? 'high' : 'auto'}
+            loading={idx === 0 ? 'eager' : 'lazy'}
             className={`absolute inset-0 w-full h-full object-contain transition-opacity duration-500 ${
               idx === current ? 'opacity-100 z-10' : 'opacity-0 z-0'
             }`}
@@ -70,18 +74,22 @@ export default function HeroSlider() {
         <ChevronRight className="w-5 h-5" />
       </button>
 
-      {/* Dots */}
-      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 bg-slate-900/60 px-3 py-1.5 rounded-full">
+      {/* Dots with accessible 32px+ touch targets */}
+      <div className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 flex items-center gap-1 bg-slate-900/70 px-2 py-0.5 rounded-full">
         {slides.map((_, idx) => (
           <button
             key={idx}
             type="button"
             onClick={() => setCurrent(idx)}
             aria-label={`Slide ${idx + 1}`}
-            className={`h-2 rounded-full transition-all ${
-              idx === current ? 'w-6 bg-emerald-400' : 'w-2 bg-white/60'
-            }`}
-          />
+            className="p-2 flex items-center justify-center"
+          >
+            <span
+              className={`block h-2 rounded-full transition-all ${
+                idx === current ? 'w-6 bg-emerald-400' : 'w-2 bg-white/70'
+              }`}
+            />
+          </button>
         ))}
       </div>
     </div>

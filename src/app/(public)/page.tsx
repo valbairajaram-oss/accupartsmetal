@@ -107,7 +107,6 @@ export default async function HomePage() {
                 href="/pdf/ACCUPARTS%20METAL%20INDUSTRIES-CATALOGUE_compressed.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                download="ACCUPARTS METAL INDUSTRIES-CATALOGUE.pdf"
                 className="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-emerald-400/50 text-white font-semibold px-5 py-3.5 transition-all"
               >
                 <FileDown className="w-4 h-4 text-emerald-400" />

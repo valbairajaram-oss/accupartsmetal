@@ -103,12 +103,6 @@ export default async function HomePage() {
                 whatsappNumber={setting.whatsapp}
                 className="rounded-xl px-6 py-3.5"
               />
-              <Link
-                href="/request-quote"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-600 hover:border-emerald-400 text-white font-semibold px-6 py-3.5 transition-colors"
-              >
-                <span>Request Quote</span>
-              </Link>
               <a
                 href="/pdf/ACCUPARTS%20METAL%20INDUSTRIES-CATALOGUE_compressed.pdf"
                 target="_blank"

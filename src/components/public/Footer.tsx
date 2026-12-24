@@ -44,6 +44,16 @@ export default function Footer({
             <li><Link href="/industries-we-serve" className="hover:text-emerald-400 transition-colors">Industries We Serve</Link></li>
             <li><Link href="/blogs" className="hover:text-emerald-400 transition-colors">Blogs</Link></li>
             <li><Link href="/contact-us" className="hover:text-emerald-400 transition-colors">Contact Us</Link></li>
+            <li>
+              <a
+                href="/pdf/ACCUPARTS%20METAL%20INDUSTRIES-CATALOGUE_compressed.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-emerald-400 transition-colors"
+              >
+                Get Catalogue (PDF)
+              </a>
+            </li>
           </ul>
         </div>
 

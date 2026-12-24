@@ -1,6 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Award, CheckCircle2, Factory, ShieldCheck, Globe2 } from 'lucide-react';
+import { ArrowRight, Award, CheckCircle2, Factory, ShieldCheck, Globe2, FileDown } from 'lucide-react';
 import prisma from '@/lib/prisma';
 import { getPublicShellData } from '@/lib/publicData';
 import ProductCard, { ProductCardData } from '@/components/public/ProductCard';
@@ -109,6 +109,16 @@ export default async function HomePage() {
               >
                 <span>Request Quote</span>
               </Link>
+              <a
+                href="/pdf/ACCUPARTS%20METAL%20INDUSTRIES-CATALOGUE_compressed.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                download="ACCUPARTS METAL INDUSTRIES-CATALOGUE.pdf"
+                className="inline-flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/20 border border-emerald-400/50 text-white font-semibold px-5 py-3.5 transition-all"
+              >
+                <FileDown className="w-4 h-4 text-emerald-400" />
+                <span>Get Catalogue</span>
+              </a>
             </div>
           </div>
 

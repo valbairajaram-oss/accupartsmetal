@@ -117,7 +117,19 @@ export default function Footer({
           <p>
             &copy; {new Date().getFullYear()} {setting.companyName}. All Rights Reserved.
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
+            <span>
+              Powered by{' '}
+              <a
+                href="https://www.navjivaninfotech.in"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-emerald-400 hover:underline font-medium"
+              >
+                Navjivan Infotech
+              </a>
+            </span>
+            <span className="text-slate-600">|</span>
             <Link href="/admin/login" className="hover:text-emerald-400 transition-colors">
               Admin Login
             </Link>

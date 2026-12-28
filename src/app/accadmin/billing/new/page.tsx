@@ -72,7 +72,7 @@ export default function NewInvoicePage() {
         throw new Error(err.error || 'Failed to create bill');
       }
       toast.success('GST Bill created!');
-      router.push('/admin/billing');
+      router.push('/accadmin/billing');
     } catch (err: any) {
       toast.error(err.message);
     } finally {

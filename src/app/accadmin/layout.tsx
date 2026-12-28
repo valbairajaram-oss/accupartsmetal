@@ -17,13 +17,13 @@ import {
 import toast from 'react-hot-toast';
 
 const navItems = [
-  { href: '/admin', label: 'Dashboard', icon: LayoutDashboard },
-  { href: '/admin/products', label: 'Products & Categories', icon: Package },
-  { href: '/admin/blogs', label: 'Blogs', icon: BookOpen },
-  { href: '/admin/inquiries', label: 'Inquiries', icon: MessageSquare },
-  { href: '/admin/billing', label: 'GST Billing & PDF Bill', icon: FileText },
-  { href: '/admin/billing/parties', label: 'Parties / Customers', icon: Users },
-  { href: '/admin/settings', label: 'Site Settings', icon: Settings },
+  { href: '/accadmin', label: 'Dashboard', icon: LayoutDashboard },
+  { href: '/accadmin/products', label: 'Products & Categories', icon: Package },
+  { href: '/accadmin/blogs', label: 'Blogs', icon: BookOpen },
+  { href: '/accadmin/inquiries', label: 'Inquiries', icon: MessageSquare },
+  { href: '/accadmin/billing', label: 'GST Billing & PDF Bill', icon: FileText },
+  { href: '/accadmin/billing/parties', label: 'Parties / Customers', icon: Users },
+  { href: '/accadmin/settings', label: 'Site Settings', icon: Settings },
 ];
 
 export default function AdminLayout({
@@ -34,14 +34,14 @@ export default function AdminLayout({
   const pathname = usePathname();
   const router = useRouter();
 
-  if (pathname === '/admin/login') {
+  if (pathname === '/accadmin/login') {
     return <>{children}</>;
   }
 
   async function handleLogout() {
     await fetch('/api/auth/logout', { method: 'POST' });
     toast.success('Logged out');
-    router.push('/admin/login');
+    router.push('/accadmin/login');
   }
 
   return (

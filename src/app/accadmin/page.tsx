@@ -14,10 +14,10 @@ export default async function AdminDashboardPage() {
     ]);
 
   const cards = [
-    { label: 'Total Products', value: productCount, href: '/admin/products' },
-    { label: 'Categories', value: categoryCount, href: '/admin/products' },
-    { label: 'Website Inquiries', value: inquiryCount, href: '/admin/inquiries' },
-    { label: 'GST Invoices (Bills)', value: invoiceCount, href: '/admin/billing' },
+    { label: 'Total Products', value: productCount, href: '/accadmin/products' },
+    { label: 'Categories', value: categoryCount, href: '/accadmin/products' },
+    { label: 'Website Inquiries', value: inquiryCount, href: '/accadmin/inquiries' },
+    { label: 'GST Invoices (Bills)', value: invoiceCount, href: '/accadmin/billing' },
   ];
 
   return (

@@ -61,7 +61,7 @@ export default function AdminBillingPage() {
           </p>
         </div>
         <Link
-          href="/admin/billing/new"
+          href="/accadmin/billing/new"
           className="inline-flex items-center gap-2 rounded-xl bg-brand-brass hover:bg-brand-brass-dark text-white text-sm font-semibold px-4 py-2.5"
         >
           <Plus className="w-4 h-4" />

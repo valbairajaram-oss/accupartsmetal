@@ -129,10 +129,6 @@ export default function Footer({
                 Navjivan Infotech
               </a>
             </span>
-            <span className="text-slate-600">|</span>
-            <Link href="/admin/login" className="hover:text-emerald-400 transition-colors">
-              Admin Login
-            </Link>
           </div>
         </div>
       </div>
